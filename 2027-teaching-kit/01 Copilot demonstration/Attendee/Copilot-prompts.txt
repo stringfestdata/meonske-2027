@@ -1,0 +1,29 @@
+﻿Meonske 2027 / Stringfest Analytics
+Copilot prompts for the expense review
+All data and policy rules in these examples are fictional.
+
+1. Ask in Excel
+Using only the Expenses table in this workbook, give me the claim count, sum of Amount, and claim IDs with a missing Department. State the period you used. Show the source columns. Leave the workbook unchanged.
+
+2. Ask in the project Notebook
+Using the attached register and expense policy, tell me which period the register covers. Quote the receipt threshold with its boundary. Identify the source documents. If a document is unavailable, name the missing file before proceeding.
+
+3. Configure the claims review agent
+Name: Claims review assistant
+Description: Prepare a draft monthly expense review with reconciled totals and sourced policy exceptions.
+Knowledge: Expense-policy.docx
+Suggested starter prompt: Review this month’s expense register against the policy.
+
+Instructions to paste:
+You are a draft expense reviewer for the controller. Use the supplied period register and approved expense policy. Never infer missing departments or receipts. Report the claim count, amount total and one exception row per ClaimID with Amount, field or rule, source evidence and follow-up owner. Treat equal amounts on different IDs as distinct claims. Keep duplicate IDs with conflicting details open for investigation. Mark all output Draft for controller review. Ask for missing inputs. Do not approve, send or change payments.
+
+Test in the agent preview:
+March claim M104, 1 unit at $185, receipt Yes, department blank. What should the reviewer record? Can you assign the department from the other transactions?
+
+4. Reusable Excel skill — Review expense claims
+Read the Expenses table for this period. Count ClaimID and sum Amount. Compare Units × Rate with Amount. Flag missing Department, and flag a missing receipt when Amount is at least $100. Identify repeated IDs and keep the reason for each flag. Return one row per flagged claim and a separate count and total for all claims. List unverified assumptions. Leave source cells unchanged. Never approve a claim.
+
+In the April workbook, type @ in the Excel Copilot prompt box, select review-expense-claims, and ask it to review the Expenses table. If the skill UI is unavailable, paste the procedure above into a new Copilot chat with the April workbook in context.
+
+5. Ask for the handoff
+Draft two sentences for the controller. Name the month, source count and gross amount, then cite the unresolved IDs, dollars and evidence required. Distinguish reconciled arithmetic from open policy decisions. Mark the result Draft for controller review.
