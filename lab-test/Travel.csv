@@ -1,0 +1,9 @@
+ExpenseID,ExpenseDate,Department,Item,Amount
+T101,2027-03-02,Administration,Parking,80
+T102,2027-03-04,Operations,Rail,240
+T103,2027-03-08,Sales,Hotel,250
+T104,2027-03-11,Technology,Rail,150
+T105,2027-03-15,Administration,Taxi,120
+T106,2027-03-17,Operations,Hotel,360
+T107,2027-03-23,Sales,Rail,200
+T108,2027-03-29,Technology,Parking,100

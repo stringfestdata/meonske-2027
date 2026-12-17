@@ -1,0 +1,32 @@
+Meonske 2027 lab test
+
+Right-click MeonskeLab.zip and choose Extract All. Keep the extracted
+files together in any folder participants can open. Use a working copy
+for the tests below.
+
+Excel
+Open Travel-check.xlsx. The eight claims total $1,500. Change F9 from
+4 to 5. The total should rise to $1,520. Undo the change. The Department
+column has a dropdown. This workbook is for the Excel test only.
+
+Power BI Desktop
+Open Expense-report.pbix. It shows saved results until you refresh.
+For a live test, choose Home > Transform data (arrow) > Edit parameters.
+Set DataFolder to the full path of the extracted folder. Select OK,
+apply changes if prompted, then select Home > Refresh. The starting
+path is C:\MeonskeLab. You can use the lab's usual folder instead.
+
+Power BI reads Travel.csv ($1,500), Supplies.csv ($1,000) and the
+DepartmentBudget table in Budget.xlsx ($2,600). With all departments
+visible, expenses are $2,500, or $100 under budget. Select Operations
+to see $900 in expenses against $800 budgeted.
+
+To verify a live connection, change Operations in Budget.xlsx (C10)
+from 800 to 900, save and close Excel, then refresh Power BI. With
+Operations selected, the variance should be zero. Restore 800, save,
+close and refresh again. Clear the selection to see all departments.
+
+To check file access from a blank report, use Home > Get data and
+browse to the extracted folder. Use Text/CSV for either CSV file or
+Excel workbook for Budget.xlsx. Choose DepartmentBudget in Navigator.
+

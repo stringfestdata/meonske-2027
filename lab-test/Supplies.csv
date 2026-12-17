@@ -1,0 +1,9 @@
+ExpenseID,ExpenseDate,Department,Item,Amount
+S101,2027-03-01,Administration,Printer paper,100
+S102,2027-03-05,Operations,Safety gloves,180
+S103,2027-03-09,Sales,Name badges,45
+S104,2027-03-10,Technology,Keyboards,300
+S105,2027-03-16,Administration,Folders,50
+S106,2027-03-19,Operations,Packing tape,120
+S107,2027-03-24,Sales,Brochures,55
+S108,2027-03-30,Technology,Cables,150
