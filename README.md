@@ -18,4 +18,14 @@ Thursday covers February travel expenses. Friday covers conference registration 
 
 The [Excel TA answer key](2027-teaching-kit/TA-answer-key.docx) covers both sessions. Each Excel instructor folder includes the scripted slides, Word demo notes, completed workbook and optional merge files.
 
-For the full teaching index, download the repository and open **2027-teaching-kit/START HERE.html** locally. Share the attendee ZIP with learners. It excludes the instructor materials and answer key.
+## Teaching the Power BI sessions
+
+Both sessions run 70 minutes in Power BI Desktop for Windows. Allow nine more minutes for either optional exercise. Each instructor folder includes slides with read-aloud notes, a timed Word script and a completed PBIX with the extra exercise on its second page.
+
+**Thursday** starts from a blank report. Import the Finance table from Finance-source.xlsx, check the month labels in Power Query and reconcile March expenses to the budget.
+
+**Friday** stands alone. Open Bookstore-start.pbix and use the six records in Bookstore.xlsx to check a two-day campus sale. The first page of the Word guide gives the assignment. Optional hints follow on pages 2 and 3.
+
+The [Power BI TA answer key](2027-teaching-kit/Power-BI-TA-answer-key.docx) covers both reports. Use the [lab checklist](2027-teaching-kit/Power-BI-lab-check.docx) on a guest workstation before class.
+
+For the full teaching index, download the repository and open **2027-teaching-kit/START HERE.html** locally. Share the attendee ZIP with learners. It excludes the instructor materials and answer keys.
