@@ -7,16 +7,16 @@ Kent State University · May 2027 · George Mount, Stringfest Analytics
 | Session | Attendee files | Instructor files |
 | --- | --- | --- |
 | 01 Copilot demonstration | [Practice files](01%20Copilot%20demonstration/Attendee/) | [Teaching materials](01%20Copilot%20demonstration/Instructor/) |
-| 02 Excel tutorial | [Practice files](02%20Excel%20tutorial/Attendee/) | [Teaching materials](02%20Excel%20tutorial/Instructor/) |
+| 02 Excel tutorial | [Participant guide](02%20Excel%20tutorial/Participant-guide.docx) and [starter](02%20Excel%20tutorial/Expense-start.xlsx) | [Slides with notes](02%20Excel%20tutorial/Excel-tutorial.pptx) and [solution](02%20Excel%20tutorial/Expense-solution.xlsx) |
 | 03 Excel case | [Practice files](03%20Excel%20case/Attendee/) | [Teaching materials](03%20Excel%20case/Instructor/) |
 | 04 Power BI tutorial | [Practice files](04%20Power%20BI%20tutorial/Attendee/) | [Teaching materials](04%20Power%20BI%20tutorial/Instructor/) |
 | 05 Power BI case | [Practice files](05%20Power%20BI%20case/Attendee/) | [Teaching materials](05%20Power%20BI%20case/Instructor/) |
 
 ## Teaching the Excel sessions
 
-Thursday covers February travel expenses. Friday covers conference registration and includes optional hints. Each session runs 70 minutes and includes an optional Power Query merge. Use desktop Excel for Windows with Power Query. Neither exercise requires dynamic array formulas or an AI account.
+Thursday covers February travel expenses. Use Excel Tables, the Watch Window and Power Query to audit a workbook prepared with AI and check the nightly hotel limit. Friday covers conference registration and includes optional hints and a Power Query merge. Each session runs 70 minutes. Use desktop Excel for Windows with Power Query. Neither exercise requires dynamic array formulas or an AI account.
 
-The [Excel TA answer key](2027-teaching-kit/TA-answer-key.docx) covers both sessions. Each Excel instructor folder includes the scripted slides, Word demo notes, completed workbook and optional merge files.
+The [Excel TA answer key](2027-teaching-kit/TA-answer-key.docx) covers both sessions. Thursday's tutorial has four files in one folder. The slides include the timed instructor script. Give attendees the guide and the starter workbook. Friday's instructor folder also includes Word demo notes and optional merge files.
 
 ## Teaching the Power BI sessions
 
