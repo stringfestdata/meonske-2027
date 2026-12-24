@@ -14,11 +14,11 @@ Kent State University · May 2027 · George Mount, Stringfest Analytics
 
 ## Teaching the Excel sessions
 
-Thursday covers February travel expenses. Use Excel Tables, the Watch Window and Power Query to audit a workbook prepared with AI and unpivot nightly hotel charges to find policy exceptions. Friday’s independent case asks why two lunch orders can have matching totals and different meals. Participants audit the conference roster, refresh the order and optionally merge badge scans with the full register. Each session runs 70 minutes. Use desktop Excel for Windows with Power Query. Neither exercise requires dynamic array formulas or an AI account.
+Thursday covers February travel expenses. Use Excel Tables, the Watch Window and Power Query to audit a workbook prepared with AI and unpivot nightly hotel charges to find policy exceptions. On Friday, follow a conference registration from the roster to the lunch order. Repair a fee formula, find a repeat registration with COUNTIF and refresh a Power Query summary when a guest changes meals. Each session runs 70 minutes. Use desktop Excel for Windows with Power Query. Neither exercise requires dynamic array formulas or an AI account.
 
 The [Excel TA answer key](2027-teaching-kit/TA-answer-key.docx) covers both sessions. Each Excel session has four files in one folder. The PowerPoint notes include the timed script. The [Meonske Labs page](https://stringfestanalytics.com/meonske-labs/) offers the attendee ZIP with each session’s guide, starter workbook and a PDF of the Excel slides without presenter notes.
 
-Friday’s participant guide opens with the assignment and provides optional hints on pages 2–5. The solution is saved after the cancellation. To replay the call on a copy, set R002 to Confirmed on Roster and refresh. Change R002 back to Canceled and refresh again.
+Friday’s seven-page guide walks through the exercise with screenshots and checks at each step. To replay the last step in a copy of Audit-solution.xlsx, change Leo’s lunch in Roster!E10 to Standard and choose Data > Refresh All. On Lunches, look for 16 standard and 8 vegetarian meals. Change E10 back to Vegetarian and refresh again. The mix changes to 15 standard and 9 vegetarian, while the total stays at 24 meals.
 
 ## Teaching the Power BI sessions
 
