@@ -14,9 +14,9 @@ Kent State University · May 2027 · George Mount, Stringfest Analytics
 
 ## Teaching the Excel sessions
 
-Thursday covers February travel expenses. Use Excel Tables, the Watch Window and Power Query to audit a workbook prepared with AI and check the nightly hotel limit. Friday covers conference registration and includes optional hints and a Power Query merge. Each session runs 70 minutes. Use desktop Excel for Windows with Power Query. Neither exercise requires dynamic array formulas or an AI account.
+Thursday covers February travel expenses. Use Excel Tables, the Watch Window and Power Query to audit a workbook prepared with AI and unpivot nightly hotel charges to find policy exceptions. Friday covers conference registration and includes optional hints and a Power Query merge. Each session runs 70 minutes. Use desktop Excel for Windows with Power Query. Neither exercise requires dynamic array formulas or an AI account.
 
-The [Excel TA answer key](2027-teaching-kit/TA-answer-key.docx) covers both sessions. Thursday's tutorial has four files in one folder. The slides include the timed instructor script. Give attendees the guide and the starter workbook. Friday's instructor folder also includes Word demo notes and optional merge files.
+The [Excel TA answer key](2027-teaching-kit/TA-answer-key.docx) covers both sessions. Thursday's tutorial has four files in one folder. The slides include the timed instructor script. The [Meonske Labs page](https://stringfestanalytics.com/meonske-labs/) offers the attendee ZIP with the guide, starter workbook and a PDF of the Excel slides without presenter notes. Friday's instructor folder also includes Word demo notes and optional merge files.
 
 ## Teaching the Power BI sessions
 
