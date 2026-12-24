@@ -9,8 +9,8 @@ Kent State University · May 2027 · George Mount, Stringfest Analytics
 | 01 Copilot demonstration | [Practice files](01%20Copilot%20demonstration/Attendee/) | [Teaching materials](01%20Copilot%20demonstration/Instructor/) |
 | 02 Excel tutorial | [Participant guide](02%20Excel%20tutorial/Participant-guide.docx) and [starter](02%20Excel%20tutorial/Expense-start.xlsx) | [Slides with notes](02%20Excel%20tutorial/Excel-tutorial.pptx) and [solution](02%20Excel%20tutorial/Expense-solution.xlsx) |
 | 03 Excel case | [Participant guide](03%20Excel%20case/Participant-guide.docx) and [starter](03%20Excel%20case/Audit-start.xlsx) | [Slides with notes](03%20Excel%20case/Excel-case.pptx) and [solution](03%20Excel%20case/Audit-solution.xlsx) |
-| 04 Power BI tutorial | [Practice files](04%20Power%20BI%20tutorial/Attendee/) | [Teaching materials](04%20Power%20BI%20tutorial/Instructor/) |
-| 05 Power BI case | [Practice files](05%20Power%20BI%20case/Attendee/) | [Teaching materials](05%20Power%20BI%20case/Instructor/) |
+| 04 Power BI tutorial | [Illustrated guide](04%20Power%20BI%20tutorial/Participant-guide.docx) · [Excel source](04%20Power%20BI%20tutorial/Finance-source.xlsx) | [Slides with timed notes](04%20Power%20BI%20tutorial/Power-BI-tutorial.pptx) · [Completed report](04%20Power%20BI%20tutorial/Budget-solution.pbix) |
+| 05 Power BI case | [Illustrated guide](05%20Power%20BI%20case/Participant-guide.docx) · [Starting report](05%20Power%20BI%20case/Bookstore-start.pbix) · [Excel source](05%20Power%20BI%20case/Bookstore.xlsx) | [Slides with timed notes](05%20Power%20BI%20case/Power-BI-case.pptx) · [Completed report](05%20Power%20BI%20case/Bookstore-solution.pbix) |
 
 ## Teaching the Excel sessions
 
@@ -22,11 +22,11 @@ Friday’s seven-page guide walks through the exercise with screenshots and chec
 
 ## Teaching the Power BI sessions
 
-Both sessions run 70 minutes in Power BI Desktop for Windows. Allow nine more minutes for either optional exercise. Each instructor folder includes slides with read-aloud notes, a timed Word script and a completed PBIX with the extra exercise on its second page.
+Both guided workshops run 70 minutes in Power BI Desktop for Windows. Each folder includes an illustrated seven-page guide, a deck with the timed script in the speaker notes and a completed report. The attendee ZIP includes the slides as PDFs without presenter notes.
 
-**Thursday** starts from a blank report. Import the Finance table from Finance-source.xlsx, check the month labels in Power Query and reconcile March expenses to the budget.
+**Thursday** starts with Finance-source.xlsx and a blank report. Import only the Finance table. Build three measures and expand Operations in the matrix. February and March each finish $600 under budget, while the contractor overrun increases by $3,900.
 
-**Friday** stands alone. Open Bookstore-start.pbix and use the six records in Bookstore.xlsx to check a two-day campus sale. The first page of the Word guide gives the assignment. Optional hints follow on pages 2 and 3.
+**Friday** stands alone. Open Bookstore-start.pbix with Friday selected. Use the existing measures to calculate the dollar gap and percent of goal. Format a matrix by day and category. Check the combined result in Bookstore.xlsx by dividing $10,300 by $10,000. The report should show 103.0%.
 
 The [Power BI TA answer key](2027-teaching-kit/Power-BI-TA-answer-key.docx) covers both reports. Use the [lab checklist](2027-teaching-kit/Power-BI-lab-check.docx) on a guest workstation before class.
 
